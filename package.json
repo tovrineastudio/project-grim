@@ -1,7 +1,7 @@
 {
   "name": "project-grim",
   "version": "10.0.0",
-  "description": "PROJECT GRIM Ver.10.0 GAME JAM EDITION — ワンボタン・トラップアクション by NOX LUME STUDIO",
+  "description": "盗掘ダッシュ！ Ver.10.0 GAME JAM EDITION — ワンボタン・トラップアクション by Tovrinea Studio",
   "private": true,
   "type": "module",
   "scripts": {

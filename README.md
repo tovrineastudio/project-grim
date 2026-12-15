@@ -1,6 +1,6 @@
-# PROJECT GRIM — NOX LUME STUDIO
+# 盗掘ダッシュ！ — Tovrinea Studio
 
-ワンボタン・トラップアクション **PROJECT GRIM** の公式リポジトリ（GitHub Pages 公開・PWA 対応版）。
+ワンボタン・トラップアクション **盗掘ダッシュ！** の公式リポジトリ（GitHub Pages 公開・PWA 対応版）。
 
 ---
 

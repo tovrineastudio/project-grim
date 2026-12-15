@@ -1,5 +1,5 @@
 // =============================================================================
-// PROJECT GRIM Ver.10.0 — GAME JAM EDITION Animation & Particle VFX System
+// 盗掘ダッシュ！ Ver.10.0 — GAME JAM EDITION Animation & Particle VFX System
 // Strictly visual presentation layer: NEVER alters physics, hitboxes, or timing.
 // =============================================================================
 import { PHYSICS } from './stages.js?v=20261210-1';

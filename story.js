@@ -1,5 +1,5 @@
 // =============================================================================
-// PROJECT GRIM Ver.10.0 — GAME JAM EDITION
+// 盗掘ダッシュ！ Ver.10.0 — GAME JAM EDITION
 // Official lore, character profile, Curse of Synchrony, 7 Sealed Relics,
 // per-stage intro/clear story text, and ending script.
 // Single source of truth for narrative text (stage order, theme keys, actors,
@@ -7,7 +7,7 @@
 // =============================================================================
 
 export const WORLD = {
-  title: 'PROJECT GRIM',
+  title: '盗掘ダッシュ！',
   concept:
     '欲深い墓荒らしが世界各地の古代墳墓から伝説の財宝を盗み出し、怒り狂う死者たちに追われながら、古代の呪いと危険なトラップを逆手に取って逃げ切るハイスピードなワンボタン・カートゥーンアクション。',
   protagonist: {
@@ -157,7 +157,7 @@ export const ENDING_STORY = {
     'ついに呪いを解き、莫大な財宝を手に入れたグリム。これで一生、働かずに暮らせる！ しかし、財宝の中には別の呪いが眠っていた……。',
   quote: '「次もきっと、楽な仕事だ！」',
   finale: 'THE END...?',
-  credit: 'Developed by NOX LUME STUDIO',
+  credit: 'Developed by Tovrinea Studio',
   action: 'タイトルへ',
 };
 

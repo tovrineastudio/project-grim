@@ -1,4 +1,4 @@
-// PROJECT GRIM — PWA Install, Auto-Update, Offline & Mobile Standalone Controller
+// 盗掘ダッシュ！ — PWA Install, Auto-Update, Offline & Mobile Standalone Controller
 // Maintains full compatibility with GitHub Pages subpath hosting, standard browser play,
 // desktop/browser Fullscreen API, and iPhone/Android PWA standalone launches.
 
@@ -310,7 +310,7 @@ export function initPwa({
     deferredPrompt = null;
     closeIosGuide();
     syncRuntimeFlags();
-    onNotice?.('PROJECT GRIM をインストールしました！', 3400);
+    onNotice?.('盗掘ダッシュ！ をインストールしました！', 3400);
   });
 
   // Display-mode changes (e.g. launching/transitioning into standalone window)

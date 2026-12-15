@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Automatically synchronizes PROJECT GRIM's PWA Service Worker (sw.js) and
+// Automatically synchronizes 盗掘ダッシュ！'s PWA Service Worker (sw.js) and
 // pwa-manifest.json with content hashes of all core code & referenced assets.
 // Run `npm run pwa:sync` (or `npm run build`) before deploying updates to GitHub Pages.
 

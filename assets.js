@@ -1,5 +1,5 @@
 // =============================================================================
-// PROJECT GRIM Ver.10.0 — GAME JAM EDITION (Formal Sprite & Scale Registry)
+// 盗掘ダッシュ！ Ver.10.0 — GAME JAM EDITION (Formal Sprite & Scale Registry)
 // URLs resolve relative to this module (e.g. './img/actors/grim_run.png').
 // Leave any slot null to use the built-in procedural Western-cartoon artwork.
 //

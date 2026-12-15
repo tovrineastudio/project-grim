@@ -1,8 +1,8 @@
 {
   "id": "./?app=nox-lume-project-grim",
-  "name": "PROJECT GRIM",
-  "short_name": "PROJECT GRIM",
-  "description": "跳べば、死者も跳ぶ。避けた罠に、敵だけを誘い込め。NOX LUME STUDIOのワンボタン・トラップアクション。",
+  "name": "盗掘ダッシュ！",
+  "short_name": "盗掘ダッシュ！",
+  "description": "跳べば、死者も跳ぶ。避けた罠に、敵だけを誘い込め。Tovrinea Studioのワンボタン・トラップアクション。",
   "lang": "ja",
   "start_url": "./?source=pwa",
   "scope": "./",

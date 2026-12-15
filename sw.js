@@ -1,4 +1,4 @@
-// PROJECT GRIM — Scoped PWA Service Worker (NOX LUME STUDIO)
+// 盗掘ダッシュ！ — Scoped PWA Service Worker (Tovrinea Studio)
 // Auto-versioned by scripts/sync-pwa.mjs (`npm run pwa:sync`).
 // Uses game-specific cache prefixes so sibling games on GitHub Pages never interfere.
 
@@ -6,8 +6,8 @@
 const PWA_BUILD = {
   "appId": "nox-lume-project-grim",
   "version": "10.0.0",
-  "coreVersion": "10.0.0-3a31d766a0",
-  "assetsVersion": "3d54734f77",
+  "coreVersion": "10.0.0-dacc62e1a6",
+  "assetsVersion": "4ef7719544",
   "coreFiles": [
     "./index.html",
     "./style.css",
@@ -257,7 +257,7 @@ async function cleanupOldCaches() {
   const keys = await caches.keys();
   await Promise.all(
     keys.map(key => {
-      // STRICT ISOLATION: only ever touch caches owned by PROJECT GRIM
+      // STRICT ISOLATION: only ever touch caches owned by 盗掘ダッシュ！
       if (!key.startsWith(CACHE_PREFIX)) return Promise.resolve();
       if (key === CORE_CACHE || key === ASSETS_CACHE) return Promise.resolve();
       return caches.delete(key);
@@ -383,7 +383,7 @@ self.addEventListener('fetch', event => {
           if (fresh && fresh.ok) await coreCache.put(INDEX_URL, fresh.clone());
           return fresh;
         } catch {
-          return new Response('Offline — PROJECT GRIM is not cached yet.', {
+          return new Response('Offline — 盗掘ダッシュ！ is not cached yet.', {
             status: 503,
             headers: { 'Content-Type': 'text/plain; charset=utf-8' },
           });

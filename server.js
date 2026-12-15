@@ -15,9 +15,14 @@ const PORT = ENV_PORT && ENV_PORT !== NGINX_PORT ? ENV_PORT : DEFAULT_PORT;
 const HOST = '0.0.0.0';
 
 const RELEASE_DOWNLOADS = new Map([
+  ['toukutsu-dash-v10.0-game-jam-edition.zip', {
+    file: 'toukutsu-dash-v10.0-game-jam-edition.zip',
+    label: '盗掘ダッシュ！ Ver.10.0 ゲームジャム提出用パッケージ（推奨）',
+    detail: '実行用HTML/CSS/JS/PWA＋アイコン＋参照画像153点のみ（開発ファイル除外）',
+  }],
   ['project-grim-v10.0-game-jam-edition.zip', {
     file: 'project-grim-v10.0-game-jam-edition.zip',
-    label: 'Ver.10.0 ゲームジャム提出用パッケージ（推奨）',
+    label: '旧タイトル版 Ver.10.0 ゲームジャム提出用パッケージ',
     detail: '実行用HTML/CSS/JS＋参照画像153点のみ（開発ファイル除外・166ファイル）',
   }],
   ['project-grim-v10.0-source-backup.zip', {
@@ -105,7 +110,7 @@ async function serveDownloadsPage(res, method) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PROJECT GRIM Ver.10.0 ダウンロード | NOX LUME STUDIO</title>
+<title>盗掘ダッシュ！ Ver.10.0 ダウンロード | Tovrinea Studio</title>
 <style>
   body{margin:0;background:#120d16;color:#f4ead8;font-family:"Hiragino Sans","Yu Gothic UI",sans-serif;display:grid;place-items:center;min-height:100vh;padding:24px;box-sizing:border-box}
   main{width:100%;max-width:760px;background:#1c1423;border:1px solid #493855;border-radius:14px;padding:28px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
@@ -125,8 +130,8 @@ async function serveDownloadsPage(res, method) {
 </head>
 <body>
 <main>
-  <h1>PROJECT GRIM Ver.10.0 — 配布・バックアップ ZIP</h1>
-  <p>NOX LUME STUDIO 正式リリースおよび Asobiai ゲームジャム提出用パッケージ</p>
+  <h1>盗掘ダッシュ！ Ver.10.0 — 配布・バックアップ ZIP</h1>
+  <p>Tovrinea Studio 正式リリースおよび Asobiai ゲームジャム提出用パッケージ</p>
   <ul>${items.join('')}</ul>
   <a class="back" href="/">← ゲーム画面に戻る</a>
 </main>
@@ -284,12 +289,12 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.on('error', err => {
-  console.error(`Failed to start PROJECT GRIM on ${HOST}:${PORT}:`, err);
+  console.error(`Failed to start 盗掘ダッシュ！ on ${HOST}:${PORT}:`, err);
   process.exit(1);
 });
 
 server.listen(PORT, HOST, () => {
-  console.log(`PROJECT GRIM running at http://${HOST}:${PORT}`);
+  console.log(`盗掘ダッシュ！ running at http://${HOST}:${PORT}`);
 });
 
 const shutdown = () => {
