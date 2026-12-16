@@ -11,7 +11,10 @@
   - 識別 ID: `./?app=nox-lume-project-grim`
   - スコープ: `./` / 起動 URL: `./?source=pwa`
   - 表示モード: `display: "standalone"` / `display_override: ["fullscreen", "standalone"]` / `orientation: "landscape"`
-- `public/icons/` — PWA 公式 PNG アイコン
+- `favicon.ico` & `public/icons/` — 専用ファビコンおよび PWA 公式 PNG アイコン
+  - `favicon.ico` (16×16 / 32×32 / 48×48 マルチ解像度 ICO)
+  - `favicon-16x16.png` (16×16, ブラウザタブ用 PNG)
+  - `favicon-32x32.png` (32×32, ブラウザタブ用 PNG)
   - `icon-192.png` (192×192, `any`)
   - `icon-512.png` (512×512, `any`)
   - `icon-maskable-512.png` (512×512, `maskable`・周囲14%以上のセーフゾーン確保)

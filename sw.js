@@ -6,7 +6,7 @@
 const PWA_BUILD = {
   "appId": "nox-lume-project-grim",
   "version": "10.0.0",
-  "coreVersion": "10.0.0-dacc62e1a6",
+  "coreVersion": "10.0.0-08f4915b01",
   "assetsVersion": "4ef7719544",
   "coreFiles": [
     "./index.html",
@@ -24,6 +24,9 @@ const PWA_BUILD = {
     "./strings.js",
     "./vfx.js",
     "./manifest.webmanifest",
+    "./favicon.ico",
+    "./public/icons/favicon-16x16.png",
+    "./public/icons/favicon-32x32.png",
     "./public/icons/icon-192.png",
     "./public/icons/icon-512.png",
     "./public/icons/icon-maskable-512.png",
